@@ -29,7 +29,7 @@ while True:
             if label.lower() in ['person', 'pedestrian', 'people', 'persons']:
                 x1, y1, x2, y2 = map(int, box.xyxy[0])
                 box_height = y2 - y1
-
+    
                 # Estimate distance (simple pinhole formula)
                 distance_cm = (REAL_HEIGHT * FOCAL_LENGTH) / (box_height + 1e-5)
 
